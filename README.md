@@ -1,6 +1,6 @@
 ## EXPERIMENT NO. 2 – OCC AND LOAD CHARACTERISTICS OF D.C. SHUNT GENERATOR
 
-| **Name:** KIRAN KUMAR V | | **Reg. No.:** 26018171 | |
+| **Name:** KIRAN KUMAR V | | **Reg. No.:26018171** | |
 |---|---|---|---|
 | **Date:3-12-2026| **Batch / Section:** B.E Cse | |
 
